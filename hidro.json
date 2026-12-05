@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-05T11:23:31Z",
-  "gerado_em_local": "2026-12-05T07:23:31-04:00",
-  "verificado_em_utc": "2026-12-05T11:23:31Z",
-  "verificado_em_local": "2026-12-05T07:23:31-04:00",
+  "gerado_em_utc": "2026-12-05T11:53:27Z",
+  "gerado_em_local": "2026-12-05T07:53:27-04:00",
+  "verificado_em_utc": "2026-12-05T11:53:27Z",
+  "verificado_em_local": "2026-12-05T07:53:27-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -234,16 +234,12 @@
     },
     {
       "nome": "Vallemi PY",
-      "valor_m": 6.06,
-      "data_leitura": "2026-12-04",
+      "valor_m": 6.04,
+      "data_leitura": "2026-12-05",
       "fonte": "DMH-PY",
-      "variacao_24h": -0.03,
+      "variacao_24h": -0.02,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-11-28",
-          "valor_m": 5.76
-        },
         {
           "data": "2026-11-29",
           "valor_m": 5.96
@@ -267,21 +263,21 @@
         {
           "data": "2026-12-04",
           "valor_m": 6.06
+        },
+        {
+          "data": "2026-12-05",
+          "valor_m": 6.04
         }
       ]
     },
     {
       "nome": "Concepción PY",
-      "valor_m": 6.68,
-      "data_leitura": "2026-12-04",
+      "valor_m": 6.78,
+      "data_leitura": "2026-12-05",
       "fonte": "DMH-PY",
-      "variacao_24h": 0.13,
+      "variacao_24h": 0.1,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-11-28",
-          "valor_m": 5.18
-        },
         {
           "data": "2026-11-29",
           "valor_m": 5.58
@@ -305,21 +301,21 @@
         {
           "data": "2026-12-04",
           "valor_m": 6.68
+        },
+        {
+          "data": "2026-12-05",
+          "valor_m": 6.78
         }
       ]
     },
     {
       "nome": "Assunção PY",
-      "valor_m": 4.75,
-      "data_leitura": "2026-12-04",
+      "valor_m": 4.94,
+      "data_leitura": "2026-12-05",
       "fonte": "DMH-PY",
-      "variacao_24h": 0.22,
+      "variacao_24h": 0.19,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-11-28",
-          "valor_m": 3.33
-        },
         {
           "data": "2026-11-29",
           "valor_m": 3.55
@@ -343,6 +339,10 @@
         {
           "data": "2026-12-04",
           "valor_m": 4.75
+        },
+        {
+          "data": "2026-12-05",
+          "valor_m": 4.94
         }
       ]
     }
