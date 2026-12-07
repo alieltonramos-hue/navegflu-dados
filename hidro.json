@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-07T10:53:05Z",
-  "gerado_em_local": "2026-12-07T06:53:05-04:00",
-  "verificado_em_utc": "2026-12-07T10:53:05Z",
-  "verificado_em_local": "2026-12-07T06:53:05-04:00",
+  "gerado_em_utc": "2026-12-07T11:23:23Z",
+  "gerado_em_local": "2026-12-07T07:23:23-04:00",
+  "verificado_em_utc": "2026-12-07T11:23:23Z",
+  "verificado_em_local": "2026-12-07T07:23:23-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -238,7 +238,7 @@
       "data_leitura": "2026-12-06",
       "fonte": "DMH-PY",
       "variacao_24h": 0.0,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-11-30",
@@ -272,16 +272,12 @@
     },
     {
       "nome": "Concepción PY",
-      "valor_m": 6.86,
-      "data_leitura": "2026-12-06",
+      "valor_m": 6.92,
+      "data_leitura": "2026-12-07",
       "fonte": "DMH-PY",
-      "variacao_24h": 0.08,
+      "variacao_24h": 0.06,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-11-30",
-          "valor_m": 5.9
-        },
         {
           "data": "2026-12-01",
           "valor_m": 6.14
@@ -305,21 +301,21 @@
         {
           "data": "2026-12-06",
           "valor_m": 6.86
+        },
+        {
+          "data": "2026-12-07",
+          "valor_m": 6.92
         }
       ]
     },
     {
       "nome": "Assunção PY",
-      "valor_m": 5.12,
-      "data_leitura": "2026-12-06",
+      "valor_m": 5.32,
+      "data_leitura": "2026-12-07",
       "fonte": "DMH-PY",
-      "variacao_24h": 0.18,
+      "variacao_24h": 0.2,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-11-30",
-          "valor_m": 3.76
-        },
         {
           "data": "2026-12-01",
           "valor_m": 3.96
@@ -343,6 +339,10 @@
         {
           "data": "2026-12-06",
           "valor_m": 5.12
+        },
+        {
+          "data": "2026-12-07",
+          "valor_m": 5.32
         }
       ]
     }
@@ -9676,8 +9676,8 @@
       "msg": "BDARN_DEZ_07.pdf (1503495 bytes), data confere, 4 estacoes"
     },
     "DMH-PY": {
-      "ok": true,
-      "msg": "3 paginas lidas"
+      "ok": false,
+      "msg": "2 paginas lidas; erros: Vallemi PY: sem tabela ou HTTP diferente de 200"
     },
     "AVURNAV": {
       "ok": true,
