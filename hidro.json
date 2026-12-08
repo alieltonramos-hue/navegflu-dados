@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-08T16:53:09Z",
-  "gerado_em_local": "2026-12-08T12:53:09-04:00",
-  "verificado_em_utc": "2026-12-08T16:53:09Z",
-  "verificado_em_local": "2026-12-08T12:53:09-04:00",
+  "gerado_em_utc": "2026-12-08T22:07:57Z",
+  "gerado_em_local": "2026-12-08T18:07:57-04:00",
+  "verificado_em_utc": "2026-12-08T22:07:57Z",
+  "verificado_em_local": "2026-12-08T18:07:57-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -238,7 +238,7 @@
       "data_leitura": "2026-12-08",
       "fonte": "DMH-PY",
       "variacao_24h": 0.03,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-02",
@@ -276,7 +276,7 @@
       "data_leitura": "2026-12-08",
       "fonte": "DMH-PY",
       "variacao_24h": 0.03,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-02",
@@ -314,7 +314,7 @@
       "data_leitura": "2026-12-08",
       "fonte": "DMH-PY",
       "variacao_24h": 0.18,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-02",
@@ -8707,8 +8707,8 @@
       "msg": "BDARN_DEZ_08.pdf (1501420 bytes), data confere, 4 estacoes"
     },
     "DMH-PY": {
-      "ok": true,
-      "msg": "3 paginas lidas"
+      "ok": false,
+      "msg": "0 paginas lidas; erros: Vallemi PY: ConnectTimeout: HTTPSConnectionPool(host='www.meteorologia.gov.py', port=443): Max retries exceeded with url: /nivel-rio/vermas_convencional.php?code=2000086088 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.meteorologia.gov.py', port=443) at 0x76fcfc61c740>, 'Connection to www.meteorologia.gov.py timed out. (connect timeout=15)')) | Concepción PY: ConnectTimeout: HTTPSConnectionPool(host='www.meteorologia.gov.py', port=443): Max retries exceeded with url: /nivel-rio/vermas_convencional.php?code=2000086134 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.meteorologia.gov.py', port=443) at 0x76fcfbbbfda0>, 'Connection to www.meteorologia.gov.py timed out. (connect timeout=15)')) | Assunção PY: ConnectTimeout: HTTPSConnectionPool(host='www.meteorologia.gov.py', port=443): Max retries exceeded with url: /nivel-rio/vermas_convencional.php?code=2000086218 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.meteorologia.gov.py', port=443) at 0x76fcfbc10290>, 'Connection to www.meteorologia.gov.py timed out. (connect timeout=15)'))"
     },
     "AVURNAV": {
       "ok": true,
