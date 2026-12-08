@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-08T11:22:54Z",
-  "gerado_em_local": "2026-12-08T07:22:54-04:00",
-  "verificado_em_utc": "2026-12-08T16:23:13Z",
-  "verificado_em_local": "2026-12-08T12:23:13-04:00",
+  "gerado_em_utc": "2026-12-08T16:53:09Z",
+  "gerado_em_local": "2026-12-08T12:53:09-04:00",
+  "verificado_em_utc": "2026-12-08T16:53:09Z",
+  "verificado_em_local": "2026-12-08T12:53:09-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -234,16 +234,12 @@
     },
     {
       "nome": "Vallemi PY",
-      "valor_m": 6.06,
-      "data_leitura": "2026-12-07",
+      "valor_m": 6.09,
+      "data_leitura": "2026-12-08",
       "fonte": "DMH-PY",
-      "variacao_24h": 0.02,
+      "variacao_24h": 0.03,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-01",
-          "valor_m": 6.1
-        },
         {
           "data": "2026-12-02",
           "valor_m": 6.09
@@ -267,21 +263,21 @@
         {
           "data": "2026-12-07",
           "valor_m": 6.06
+        },
+        {
+          "data": "2026-12-08",
+          "valor_m": 6.09
         }
       ]
     },
     {
       "nome": "Concepción PY",
-      "valor_m": 6.92,
-      "data_leitura": "2026-12-07",
+      "valor_m": 6.95,
+      "data_leitura": "2026-12-08",
       "fonte": "DMH-PY",
-      "variacao_24h": 0.06,
+      "variacao_24h": 0.03,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-01",
-          "valor_m": 6.14
-        },
         {
           "data": "2026-12-02",
           "valor_m": 6.32
@@ -305,21 +301,21 @@
         {
           "data": "2026-12-07",
           "valor_m": 6.92
+        },
+        {
+          "data": "2026-12-08",
+          "valor_m": 6.95
         }
       ]
     },
     {
       "nome": "Assunção PY",
-      "valor_m": 5.32,
-      "data_leitura": "2026-12-07",
+      "valor_m": 5.5,
+      "data_leitura": "2026-12-08",
       "fonte": "DMH-PY",
-      "variacao_24h": 0.2,
+      "variacao_24h": 0.18,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-01",
-          "valor_m": 3.96
-        },
         {
           "data": "2026-12-02",
           "valor_m": 4.25
@@ -343,6 +339,10 @@
         {
           "data": "2026-12-07",
           "valor_m": 5.32
+        },
+        {
+          "data": "2026-12-08",
+          "valor_m": 5.5
         }
       ]
     }
