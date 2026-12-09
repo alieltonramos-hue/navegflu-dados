@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-09T10:53:09Z",
-  "gerado_em_local": "2026-12-09T06:53:09-04:00",
-  "verificado_em_utc": "2026-12-09T11:53:13Z",
-  "verificado_em_local": "2026-12-09T07:53:13-04:00",
+  "gerado_em_utc": "2026-12-09T12:23:33Z",
+  "gerado_em_local": "2026-12-09T08:23:33-04:00",
+  "verificado_em_utc": "2026-12-09T12:23:33Z",
+  "verificado_em_local": "2026-12-09T08:23:33-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -238,7 +238,7 @@
       "data_leitura": "2026-12-08",
       "fonte": "DMH-PY",
       "variacao_24h": 0.03,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-02",
@@ -276,7 +276,7 @@
       "data_leitura": "2026-12-08",
       "fonte": "DMH-PY",
       "variacao_24h": 0.03,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-02",
@@ -314,7 +314,7 @@
       "data_leitura": "2026-12-08",
       "fonte": "DMH-PY",
       "variacao_24h": 0.18,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-02",
@@ -8707,8 +8707,8 @@
       "msg": "BDARN_DEZ_09.pdf (1501416 bytes), data confere, 4 estacoes"
     },
     "DMH-PY": {
-      "ok": true,
-      "msg": "3 paginas lidas"
+      "ok": false,
+      "msg": "0 paginas lidas; erros: Vallemi PY: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) | Concepción PY: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) | Assunção PY: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     "AVURNAV": {
       "ok": true,
