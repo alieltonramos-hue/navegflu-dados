@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-12T03:47:33Z",
-  "gerado_em_local": "2026-12-11T23:47:33-04:00",
-  "verificado_em_utc": "2026-12-12T03:47:33Z",
-  "verificado_em_local": "2026-12-11T23:47:33-04:00",
+  "gerado_em_utc": "2026-12-12T04:06:14Z",
+  "gerado_em_local": "2026-12-12T00:06:14-04:00",
+  "verificado_em_utc": "2026-12-12T04:06:14Z",
+  "verificado_em_local": "2026-12-12T00:06:14-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -10,7 +10,7 @@
       "data_leitura": "2026-12-11",
       "fonte": "BDARN CHN-6",
       "variacao_24h": -0.14,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-05",
@@ -46,8 +46,8 @@
       "nome": "Cáceres",
       "valor_m": 2.1,
       "data_leitura": "2026-12-11",
-      "fonte": "BDARN CHN-6",
-      "variacao_24h": 0.02,
+      "fonte": "DMH-PY (fallback BR)",
+      "variacao_24h": 0.03,
       "atual": true,
       "serie": [
         {
@@ -122,7 +122,7 @@
       "nome": "Ladário",
       "valor_m": 1.47,
       "data_leitura": "2026-12-11",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": 0.03,
       "atual": true,
       "serie": [
@@ -196,10 +196,10 @@
     },
     {
       "nome": "P. Murtinho",
-      "valor_m": 6.01,
+      "valor_m": 5.97,
       "data_leitura": "2026-12-11",
-      "fonte": "BDARN CHN-6",
-      "variacao_24h": 0.12,
+      "fonte": "DMH-PY (fallback BR)",
+      "variacao_24h": 0.08,
       "atual": true,
       "serie": [
         {
@@ -228,7 +228,7 @@
         },
         {
           "data": "2026-12-11",
-          "valor_m": 6.01
+          "valor_m": 5.97
         }
       ]
     },
@@ -8680,16 +8680,16 @@
   "avurnav_de": "2026-12-12",
   "fontes": {
     "BDARN": {
-      "ok": true,
-      "msg": "BDARN_DEZ_11.pdf (1509632 bytes), data confere, 4 estacoes"
+      "ok": false,
+      "msg": "indisponivel hoje (nenhum candidato com data de hoje)"
     },
     "DMH-PY": {
       "ok": true,
-      "msg": "3 paginas lidas"
+      "msg": "6 paginas lidas"
     },
     "AVURNAV": {
       "ok": true,
-      "msg": "revisao 12/12/2026; boletim do dia: sim"
+      "msg": "revisao 12/12/2026; boletim do dia: nao"
     }
   }
 }
