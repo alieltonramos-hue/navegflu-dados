@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-15T10:53:00Z",
-  "gerado_em_local": "2026-12-15T06:53:00-04:00",
-  "verificado_em_utc": "2026-12-15T16:53:26Z",
-  "verificado_em_local": "2026-12-15T12:53:26-04:00",
+  "gerado_em_utc": "2026-12-15T22:22:59Z",
+  "gerado_em_local": "2026-12-15T18:22:59-04:00",
+  "verificado_em_utc": "2026-12-15T22:22:59Z",
+  "verificado_em_local": "2026-12-15T18:22:59-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -8712,7 +8712,7 @@
     },
     "AVURNAV": {
       "ok": true,
-      "msg": "revisao 12/12/2026; boletim do dia: sim"
+      "msg": "revisao 15/12/2026; boletim do dia: sim"
     }
   }
 }
