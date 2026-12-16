@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-16T11:23:29Z",
-  "gerado_em_local": "2026-12-16T07:23:29-04:00",
-  "verificado_em_utc": "2026-12-16T16:53:21Z",
-  "verificado_em_local": "2026-12-16T12:53:21-04:00",
+  "gerado_em_utc": "2026-12-16T20:04:57Z",
+  "gerado_em_local": "2026-12-16T16:04:57-04:00",
+  "verificado_em_utc": "2026-12-16T20:04:57Z",
+  "verificado_em_local": "2026-12-16T16:04:57-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -10,7 +10,7 @@
       "data_leitura": "2026-12-16",
       "fonte": "BDARN CHN-6",
       "variacao_24h": 0.5,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-10",
@@ -48,7 +48,7 @@
       "data_leitura": "2026-12-16",
       "fonte": "BDARN CHN-6",
       "variacao_24h": 0.04,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-10",
@@ -124,7 +124,7 @@
       "data_leitura": "2026-12-16",
       "fonte": "BDARN CHN-6",
       "variacao_24h": 0.03,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-10",
@@ -198,8 +198,8 @@
       "nome": "P. Murtinho",
       "valor_m": 6.8,
       "data_leitura": "2026-12-16",
-      "fonte": "BDARN CHN-6",
-      "variacao_24h": 0.17,
+      "fonte": "DMH-PY (fallback BR)",
+      "variacao_24h": 0.21,
       "atual": true,
       "serie": [
         {
@@ -8756,16 +8756,16 @@
   "avurnav_de": "2026-12-16",
   "fontes": {
     "BDARN": {
-      "ok": true,
-      "msg": "BDARN_DEZ_16.pdf (1513962 bytes), data confere, 4 estacoes"
+      "ok": false,
+      "msg": "indisponivel hoje (nenhum candidato com data de hoje)"
     },
     "DMH-PY": {
       "ok": true,
-      "msg": "3 paginas lidas"
+      "msg": "6 paginas lidas"
     },
     "AVURNAV": {
-      "ok": true,
-      "msg": "revisao 15/12/2026; boletim do dia: sim"
+      "ok": false,
+      "msg": "Avisos-Radio em Vigor nao encontrado (3 meses); lista anterior mantida (de 2026-12-16)"
     }
   }
 }
