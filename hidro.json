@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-18T11:24:21Z",
-  "gerado_em_local": "2026-12-18T07:24:21-04:00",
-  "verificado_em_utc": "2026-12-18T11:24:21Z",
-  "verificado_em_local": "2026-12-18T07:24:21-04:00",
+  "gerado_em_utc": "2026-12-18T11:54:13Z",
+  "gerado_em_local": "2026-12-18T07:54:13-04:00",
+  "verificado_em_utc": "2026-12-18T11:54:13Z",
+  "verificado_em_local": "2026-12-18T07:54:13-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -124,7 +124,7 @@
       "data_leitura": "2026-12-17",
       "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": -0.01,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-11",
@@ -234,11 +234,11 @@
     },
     {
       "nome": "Vallemi PY",
-      "valor_m": 7.34,
+      "valor_m": 7.54,
       "data_leitura": "2026-12-18",
       "fonte": "DMH-PY",
-      "variacao_24h": -0.01,
-      "atual": false,
+      "variacao_24h": 0.19,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-12",
@@ -266,7 +266,7 @@
         },
         {
           "data": "2026-12-18",
-          "valor_m": 7.34
+          "valor_m": 7.54
         }
       ]
     },
@@ -276,7 +276,7 @@
       "data_leitura": "2026-12-18",
       "fonte": "DMH-PY",
       "variacao_24h": 0.18,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-12",
@@ -314,7 +314,7 @@
       "data_leitura": "2026-12-18",
       "fonte": "DMH-PY",
       "variacao_24h": 0.2,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-12",
@@ -8568,8 +8568,8 @@
       "msg": "indisponivel hoje (nenhum candidato com data de hoje)"
     },
     "DMH-PY": {
-      "ok": false,
-      "msg": "2 paginas lidas; erros: Vallemi PY: sem tabela ou HTTP diferente de 200 | Concepción PY: sem tabela ou HTTP diferente de 200 | Assunção PY: sem tabela ou HTTP diferente de 200 | Ladário: sem tabela ou HTTP diferente de 200"
+      "ok": true,
+      "msg": "6 paginas lidas"
     },
     "AVURNAV": {
       "ok": true,
