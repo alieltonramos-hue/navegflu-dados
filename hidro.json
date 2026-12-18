@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-17T16:23:41Z",
-  "gerado_em_local": "2026-12-17T12:23:41-04:00",
-  "verificado_em_utc": "2026-12-17T22:53:04Z",
-  "verificado_em_local": "2026-12-17T18:53:04-04:00",
+  "gerado_em_utc": "2026-12-18T01:27:57Z",
+  "gerado_em_local": "2026-12-17T21:27:57-04:00",
+  "verificado_em_utc": "2026-12-18T01:27:57Z",
+  "verificado_em_local": "2026-12-17T21:27:57-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -10,7 +10,7 @@
       "data_leitura": "2026-12-17",
       "fonte": "BDARN CHN-6",
       "variacao_24h": 1.24,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-11",
@@ -48,7 +48,7 @@
       "data_leitura": "2026-12-17",
       "fonte": "BDARN CHN-6",
       "variacao_24h": 0.12,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-11",
@@ -124,7 +124,7 @@
       "data_leitura": "2026-12-17",
       "fonte": "BDARN CHN-6",
       "variacao_24h": -0.01,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-11",
@@ -196,10 +196,10 @@
     },
     {
       "nome": "P. Murtinho",
-      "valor_m": 6.89,
+      "valor_m": 6.85,
       "data_leitura": "2026-12-17",
-      "fonte": "BDARN CHN-6",
-      "variacao_24h": 0.09,
+      "fonte": "DMH-PY (fallback BR)",
+      "variacao_24h": 0.05,
       "atual": true,
       "serie": [
         {
@@ -228,7 +228,7 @@
         },
         {
           "data": "2026-12-17",
-          "valor_m": 6.89
+          "valor_m": 6.85
         }
       ]
     },
@@ -8397,16 +8397,16 @@
   "avurnav_de": "2026-12-17",
   "fontes": {
     "BDARN": {
-      "ok": true,
-      "msg": "BDARN_DEZ_17.pdf (1303248 bytes), data confere, 4 estacoes"
+      "ok": false,
+      "msg": "indisponivel hoje (nenhum candidato com data de hoje)"
     },
     "DMH-PY": {
       "ok": true,
-      "msg": "3 paginas lidas"
+      "msg": "6 paginas lidas"
     },
     "AVURNAV": {
-      "ok": true,
-      "msg": "revisao 17/12/2026; boletim do dia: sim"
+      "ok": false,
+      "msg": "Avisos-Radio em Vigor nao encontrado (3 meses); lista anterior mantida (de 2026-12-17)"
     }
   }
 }
