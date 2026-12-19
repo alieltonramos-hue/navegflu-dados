@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-19T15:48:55Z",
-  "gerado_em_local": "2026-12-19T11:48:55-04:00",
-  "verificado_em_utc": "2026-12-19T15:48:55Z",
-  "verificado_em_local": "2026-12-19T11:48:55-04:00",
+  "gerado_em_utc": "2026-12-19T16:24:11Z",
+  "gerado_em_local": "2026-12-19T12:24:11-04:00",
+  "verificado_em_utc": "2026-12-19T16:24:11Z",
+  "verificado_em_local": "2026-12-19T12:24:11-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -238,7 +238,7 @@
       "data_leitura": "2026-12-19",
       "fonte": "DMH-PY",
       "variacao_24h": 0.16,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-13",
@@ -276,7 +276,7 @@
       "data_leitura": "2026-12-19",
       "fonte": "DMH-PY",
       "variacao_24h": 0.21,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-13",
@@ -8602,8 +8602,8 @@
       "msg": "BDARN_DEZ_19.pdf (1524285 bytes), data confere, 3 estacoes"
     },
     "DMH-PY": {
-      "ok": true,
-      "msg": "4 paginas lidas"
+      "ok": false,
+      "msg": "2 paginas lidas; erros: Vallemi PY: ReadTimeout: HTTPSConnectionPool(host='www.meteorologia.gov.py', port=443): Read timed out. (read timeout=15) | Concepción PY: sem tabela ou HTTP diferente de 200"
     },
     "AVURNAV": {
       "ok": true,
