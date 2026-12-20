@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-20T16:24:30Z",
-  "gerado_em_local": "2026-12-20T12:24:30-04:00",
-  "verificado_em_utc": "2026-12-20T16:24:30Z",
-  "verificado_em_local": "2026-12-20T12:24:30-04:00",
+  "gerado_em_utc": "2026-12-20T16:51:27Z",
+  "gerado_em_local": "2026-12-20T12:51:27-04:00",
+  "verificado_em_utc": "2026-12-20T16:51:27Z",
+  "verificado_em_local": "2026-12-20T12:51:27-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -238,7 +238,7 @@
       "data_leitura": "2026-12-20",
       "fonte": "DMH-PY",
       "variacao_24h": 0.11,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-14",
@@ -8602,8 +8602,8 @@
       "msg": "BDARN_DEZ_20.pdf (1524195 bytes), data confere, 4 estacoes"
     },
     "DMH-PY": {
-      "ok": false,
-      "msg": "2 paginas lidas; erros: Vallemi PY: ReadTimeout: HTTPSConnectionPool(host='www.meteorologia.gov.py', port=443): Read timed out. (read timeout=15)"
+      "ok": true,
+      "msg": "3 paginas lidas"
     },
     "AVURNAV": {
       "ok": true,
