@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-20T16:03:09Z",
-  "gerado_em_local": "2026-12-20T12:03:09-04:00",
-  "verificado_em_utc": "2026-12-20T16:03:09Z",
-  "verificado_em_local": "2026-12-20T12:03:09-04:00",
+  "gerado_em_utc": "2026-12-20T16:24:30Z",
+  "gerado_em_local": "2026-12-20T12:24:30-04:00",
+  "verificado_em_utc": "2026-12-20T16:24:30Z",
+  "verificado_em_local": "2026-12-20T12:24:30-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -10,7 +10,7 @@
       "data_leitura": "2026-12-20",
       "fonte": "BDARN CHN-6",
       "variacao_24h": -0.47,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-14",
@@ -48,7 +48,7 @@
       "data_leitura": "2026-12-20",
       "fonte": "BDARN CHN-6",
       "variacao_24h": 0.09,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-14",
@@ -124,7 +124,7 @@
       "data_leitura": "2026-12-20",
       "fonte": "BDARN CHN-6",
       "variacao_24h": 0.0,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-14",
@@ -198,8 +198,8 @@
       "nome": "P. Murtinho",
       "valor_m": 7.32,
       "data_leitura": "2026-12-20",
-      "fonte": "DMH-PY (fallback BR)",
-      "variacao_24h": 0.13,
+      "fonte": "BDARN CHN-6",
+      "variacao_24h": 0.12,
       "atual": true,
       "serie": [
         {
@@ -238,7 +238,7 @@
       "data_leitura": "2026-12-20",
       "fonte": "DMH-PY",
       "variacao_24h": 0.11,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-14",
@@ -8598,16 +8598,16 @@
   "avurnav_de": "2026-12-20",
   "fontes": {
     "BDARN": {
-      "ok": false,
-      "msg": "indisponivel hoje (nenhum candidato com data de hoje)"
+      "ok": true,
+      "msg": "BDARN_DEZ_20.pdf (1524195 bytes), data confere, 4 estacoes"
     },
     "DMH-PY": {
-      "ok": true,
-      "msg": "6 paginas lidas"
+      "ok": false,
+      "msg": "2 paginas lidas; erros: Vallemi PY: ReadTimeout: HTTPSConnectionPool(host='www.meteorologia.gov.py', port=443): Read timed out. (read timeout=15)"
     },
     "AVURNAV": {
-      "ok": false,
-      "msg": "Avisos-Radio em Vigor nao encontrado (3 meses); lista anterior mantida (de 2026-12-20)"
+      "ok": true,
+      "msg": "revisao 17/12/2026; boletim do dia: sim"
     }
   }
 }
