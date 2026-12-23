@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-22T22:23:22Z",
-  "gerado_em_local": "2026-12-22T18:23:22-04:00",
-  "verificado_em_utc": "2026-12-23T02:13:37Z",
-  "verificado_em_local": "2026-12-22T22:13:37-04:00",
+  "gerado_em_utc": "2026-12-23T10:22:59Z",
+  "gerado_em_local": "2026-12-23T06:22:59-04:00",
+  "verificado_em_utc": "2026-12-23T10:22:59Z",
+  "verificado_em_local": "2026-12-23T06:22:59-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -10,7 +10,7 @@
       "data_leitura": "2026-12-22",
       "fonte": "BDARN CHN-6",
       "variacao_24h": -0.04,
-      "atual": true,
+      "atual": false,
       "serie": [
         {
           "data": "2026-12-16",
@@ -46,7 +46,7 @@
       "nome": "Cáceres",
       "valor_m": 2.64,
       "data_leitura": "2026-12-22",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": 0.02,
       "atual": true,
       "serie": [
@@ -122,7 +122,7 @@
       "nome": "Ladário",
       "valor_m": 1.52,
       "data_leitura": "2026-12-22",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": -0.01,
       "atual": true,
       "serie": [
@@ -196,10 +196,10 @@
     },
     {
       "nome": "P. Murtinho",
-      "valor_m": 7.35,
+      "valor_m": 7.33,
       "data_leitura": "2026-12-22",
-      "fonte": "BDARN CHN-6",
-      "variacao_24h": -0.01,
+      "fonte": "DMH-PY (fallback BR)",
+      "variacao_24h": -0.04,
       "atual": true,
       "serie": [
         {
@@ -228,7 +228,7 @@
         },
         {
           "data": "2026-12-22",
-          "valor_m": 7.35
+          "valor_m": 7.33
         }
       ]
     },
@@ -8598,16 +8598,16 @@
   "avurnav_de": "2026-12-22",
   "fontes": {
     "BDARN": {
-      "ok": true,
-      "msg": "BDARN_DEZ_22.pdf (1524183 bytes), data confere, 4 estacoes"
+      "ok": false,
+      "msg": "indisponivel hoje (nenhum candidato com data de hoje)"
     },
     "DMH-PY": {
       "ok": true,
-      "msg": "3 paginas lidas"
+      "msg": "6 paginas lidas"
     },
     "AVURNAV": {
-      "ok": true,
-      "msg": "revisao 17/12/2026; boletim do dia: sim"
+      "ok": false,
+      "msg": "Avisos-Radio em Vigor nao encontrado (3 meses); lista anterior mantida (de 2026-12-22)"
     }
   }
 }
