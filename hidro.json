@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-25T10:24:01Z",
-  "gerado_em_local": "2026-12-25T06:24:01-04:00",
-  "verificado_em_utc": "2026-12-25T10:24:01Z",
-  "verificado_em_local": "2026-12-25T06:24:01-04:00",
+  "gerado_em_utc": "2026-12-25T10:53:27Z",
+  "gerado_em_local": "2026-12-25T06:53:27-04:00",
+  "verificado_em_utc": "2026-12-25T10:53:27Z",
+  "verificado_em_local": "2026-12-25T06:53:27-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -8572,8 +8572,8 @@
       "msg": "6 paginas lidas"
     },
     "AVURNAV": {
-      "ok": true,
-      "msg": "revisao 17/12/2026; boletim do dia: nao"
+      "ok": false,
+      "msg": "Avisos-Radio em Vigor nao encontrado (3 meses); lista anterior mantida (de 2026-12-17)"
     }
   }
 }
