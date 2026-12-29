@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-29T18:19:41Z",
-  "gerado_em_local": "2026-12-29T14:19:41-04:00",
-  "verificado_em_utc": "2026-12-29T18:19:41Z",
-  "verificado_em_local": "2026-12-29T14:19:41-04:00",
+  "gerado_em_utc": "2026-12-29T18:42:29Z",
+  "gerado_em_local": "2026-12-29T14:42:29-04:00",
+  "verificado_em_utc": "2026-12-29T18:42:29Z",
+  "verificado_em_local": "2026-12-29T14:42:29-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -238,7 +238,7 @@
       "data_leitura": "2026-12-29",
       "fonte": "DMH-PY",
       "variacao_24h": -0.09,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-23",
@@ -276,7 +276,7 @@
       "data_leitura": "2026-12-29",
       "fonte": "DMH-PY",
       "variacao_24h": -0.14,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-23",
@@ -314,7 +314,7 @@
       "data_leitura": "2026-12-29",
       "fonte": "DMH-PY",
       "variacao_24h": 0.06,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-23",
@@ -8602,8 +8602,8 @@
       "msg": "BDARN_DEZ_29.pdf (1521618 bytes), data confere, 4 estacoes"
     },
     "DMH-PY": {
-      "ok": false,
-      "msg": "0 paginas lidas; erros: Vallemi PY: sem tabela ou HTTP diferente de 200 | Concepción PY: sem tabela ou HTTP diferente de 200 | Assunção PY: sem tabela ou HTTP diferente de 200"
+      "ok": true,
+      "msg": "3 paginas lidas"
     },
     "AVURNAV": {
       "ok": true,
