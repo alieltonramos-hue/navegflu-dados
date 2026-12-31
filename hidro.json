@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-31T10:53:19Z",
-  "gerado_em_local": "2026-12-31T06:53:19-04:00",
-  "verificado_em_utc": "2026-12-31T10:53:19Z",
-  "verificado_em_local": "2026-12-31T06:53:19-04:00",
+  "gerado_em_utc": "2026-12-31T11:23:05Z",
+  "gerado_em_local": "2026-12-31T07:23:05-04:00",
+  "verificado_em_utc": "2026-12-31T11:23:05Z",
+  "verificado_em_local": "2026-12-31T07:23:05-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -46,7 +46,7 @@
       "nome": "Cáceres",
       "valor_m": 2.03,
       "data_leitura": "2026-12-31",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": -0.13,
       "atual": true,
       "serie": [
@@ -122,7 +122,7 @@
       "nome": "Ladário",
       "valor_m": 1.41,
       "data_leitura": "2026-12-31",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": 0.0,
       "atual": true,
       "serie": [
@@ -196,9 +196,9 @@
     },
     {
       "nome": "P. Murtinho",
-      "valor_m": 6.76,
+      "valor_m": 6.73,
       "data_leitura": "2026-12-31",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": -0.1,
       "atual": true,
       "serie": [
@@ -228,22 +228,18 @@
         },
         {
           "data": "2026-12-31",
-          "valor_m": 6.76
+          "valor_m": 6.73
         }
       ]
     },
     {
       "nome": "Vallemi PY",
-      "valor_m": 7.15,
-      "data_leitura": "2026-12-30",
+      "valor_m": 7.0,
+      "data_leitura": "2026-12-31",
       "fonte": "DMH-PY",
-      "variacao_24h": -0.16,
+      "variacao_24h": -0.15,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-24",
-          "valor_m": 7.82
-        },
         {
           "data": "2026-12-25",
           "valor_m": 7.79
@@ -267,21 +263,21 @@
         {
           "data": "2026-12-30",
           "valor_m": 7.15
+        },
+        {
+          "data": "2026-12-31",
+          "valor_m": 7.0
         }
       ]
     },
     {
       "nome": "Concepción PY",
-      "valor_m": 9.26,
-      "data_leitura": "2026-12-30",
+      "valor_m": 9.13,
+      "data_leitura": "2026-12-31",
       "fonte": "DMH-PY",
-      "variacao_24h": -0.14,
+      "variacao_24h": -0.13,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-24",
-          "valor_m": 9.69
-        },
         {
           "data": "2026-12-25",
           "valor_m": 9.7
@@ -305,21 +301,21 @@
         {
           "data": "2026-12-30",
           "valor_m": 9.26
+        },
+        {
+          "data": "2026-12-31",
+          "valor_m": 9.13
         }
       ]
     },
     {
       "nome": "Assunção PY",
-      "valor_m": 9.33,
-      "data_leitura": "2026-12-30",
+      "valor_m": 9.39,
+      "data_leitura": "2026-12-31",
       "fonte": "DMH-PY",
-      "variacao_24h": 0.04,
+      "variacao_24h": 0.06,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-24",
-          "valor_m": 8.94
-        },
         {
           "data": "2026-12-25",
           "valor_m": 9.01
@@ -343,6 +339,10 @@
         {
           "data": "2026-12-30",
           "valor_m": 9.33
+        },
+        {
+          "data": "2026-12-31",
+          "valor_m": 9.39
         }
       ]
     }
@@ -8598,16 +8598,16 @@
   "avurnav_de": "2026-12-31",
   "fontes": {
     "BDARN": {
-      "ok": true,
-      "msg": "BDARN_DEZ_31.pdf (1521886 bytes), data confere, 3 estacoes"
+      "ok": false,
+      "msg": "indisponivel hoje (nenhum candidato com data de hoje)"
     },
     "DMH-PY": {
       "ok": true,
-      "msg": "3 paginas lidas"
+      "msg": "6 paginas lidas"
     },
     "AVURNAV": {
-      "ok": true,
-      "msg": "revisao 17/12/2026; boletim do dia: sim"
+      "ok": false,
+      "msg": "Avisos-Radio em Vigor nao encontrado (3 meses); lista anterior mantida (de 2026-12-31)"
     }
   }
 }
