@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-31T22:23:23Z",
-  "gerado_em_local": "2026-12-31T18:23:23-04:00",
-  "verificado_em_utc": "2027-01-01T02:42:13Z",
-  "verificado_em_local": "2026-12-31T22:42:13-04:00",
+  "gerado_em_utc": "2027-01-01T10:23:12Z",
+  "gerado_em_local": "2027-01-01T06:23:12-04:00",
+  "verificado_em_utc": "2027-01-01T10:23:12Z",
+  "verificado_em_local": "2027-01-01T06:23:12-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -46,7 +46,7 @@
       "nome": "Cáceres",
       "valor_m": 2.03,
       "data_leitura": "2026-12-31",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": -0.13,
       "atual": true,
       "serie": [
@@ -122,7 +122,7 @@
       "nome": "Ladário",
       "valor_m": 1.41,
       "data_leitura": "2026-12-31",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": 0.0,
       "atual": true,
       "serie": [
@@ -196,9 +196,9 @@
     },
     {
       "nome": "P. Murtinho",
-      "valor_m": 6.76,
+      "valor_m": 6.73,
       "data_leitura": "2026-12-31",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": -0.1,
       "atual": true,
       "serie": [
@@ -228,7 +228,7 @@
         },
         {
           "data": "2026-12-31",
-          "valor_m": 6.76
+          "valor_m": 6.73
         }
       ]
     },
@@ -8598,16 +8598,16 @@
   "avurnav_de": "2026-12-31",
   "fontes": {
     "BDARN": {
-      "ok": true,
-      "msg": "BDARN_DEZ_31.pdf (1521886 bytes), data confere, 3 estacoes"
+      "ok": false,
+      "msg": "indisponivel hoje (nenhum candidato com data de hoje)"
     },
     "DMH-PY": {
       "ok": true,
-      "msg": "3 paginas lidas"
+      "msg": "6 paginas lidas"
     },
     "AVURNAV": {
-      "ok": true,
-      "msg": "revisao 17/12/2026; boletim do dia: sim"
+      "ok": false,
+      "msg": "Avisos-Radio em Vigor nao encontrado (3 meses); lista anterior mantida (de 2026-12-31)"
     }
   }
 }
