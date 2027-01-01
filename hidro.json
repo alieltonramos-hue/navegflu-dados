@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2027-01-01T11:23:55Z",
-  "gerado_em_local": "2027-01-01T07:23:55-04:00",
-  "verificado_em_utc": "2027-01-01T11:23:55Z",
-  "verificado_em_local": "2027-01-01T07:23:55-04:00",
+  "gerado_em_utc": "2027-01-01T11:53:15Z",
+  "gerado_em_local": "2027-01-01T07:53:15-04:00",
+  "verificado_em_utc": "2027-01-01T11:53:15Z",
+  "verificado_em_local": "2027-01-01T07:53:15-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -234,16 +234,12 @@
     },
     {
       "nome": "Vallemi PY",
-      "valor_m": 7.0,
-      "data_leitura": "2026-12-31",
+      "valor_m": 6.85,
+      "data_leitura": "2027-01-01",
       "fonte": "DMH-PY",
       "variacao_24h": -0.15,
-      "atual": false,
+      "atual": true,
       "serie": [
-        {
-          "data": "2026-12-25",
-          "valor_m": 7.79
-        },
         {
           "data": "2026-12-26",
           "valor_m": 7.74
@@ -267,21 +263,21 @@
         {
           "data": "2026-12-31",
           "valor_m": 7.0
+        },
+        {
+          "data": "2027-01-01",
+          "valor_m": 6.85
         }
       ]
     },
     {
       "nome": "Concepción PY",
-      "valor_m": 9.13,
-      "data_leitura": "2026-12-31",
+      "valor_m": 9.02,
+      "data_leitura": "2027-01-01",
       "fonte": "DMH-PY",
-      "variacao_24h": -0.13,
-      "atual": false,
+      "variacao_24h": -0.11,
+      "atual": true,
       "serie": [
-        {
-          "data": "2026-12-25",
-          "valor_m": 9.7
-        },
         {
           "data": "2026-12-26",
           "valor_m": 9.69
@@ -305,6 +301,10 @@
         {
           "data": "2026-12-31",
           "valor_m": 9.13
+        },
+        {
+          "data": "2027-01-01",
+          "valor_m": 9.02
         }
       ]
     },
@@ -8602,8 +8602,8 @@
       "msg": "BDARN_JAN_01.pdf (1522229 bytes), data confere, 3 estacoes"
     },
     "DMH-PY": {
-      "ok": false,
-      "msg": "1 paginas lidas; erros: Vallemi PY: ReadTimeout: HTTPSConnectionPool(host='www.meteorologia.gov.py', port=443): Read timed out. (read timeout=15) | Concepción PY: ReadTimeout: HTTPSConnectionPool(host='www.meteorologia.gov.py', port=443): Read timed out. (read timeout=15)"
+      "ok": true,
+      "msg": "3 paginas lidas"
     },
     "AVURNAV": {
       "ok": true,
