@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2027-01-02T10:24:04Z",
-  "gerado_em_local": "2027-01-02T06:24:04-04:00",
-  "verificado_em_utc": "2027-01-02T10:24:04Z",
-  "verificado_em_local": "2027-01-02T06:24:04-04:00",
+  "gerado_em_utc": "2027-01-02T10:53:29Z",
+  "gerado_em_local": "2027-01-02T06:53:29-04:00",
+  "verificado_em_utc": "2027-01-02T10:53:29Z",
+  "verificado_em_local": "2027-01-02T06:53:29-04:00",
   "estacoes": [
     {
       "nome": "Cuiabá",
@@ -46,9 +46,9 @@
       "nome": "Cáceres",
       "valor_m": 1.93,
       "data_leitura": "2027-01-01",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": -0.1,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-26",
@@ -122,9 +122,9 @@
       "nome": "Ladário",
       "valor_m": 1.4,
       "data_leitura": "2027-01-01",
-      "fonte": "BDARN CHN-6",
+      "fonte": "DMH-PY (fallback BR)",
       "variacao_24h": -0.01,
-      "atual": false,
+      "atual": true,
       "serie": [
         {
           "data": "2026-12-26",
@@ -196,16 +196,12 @@
     },
     {
       "nome": "P. Murtinho",
-      "valor_m": 6.63,
-      "data_leitura": "2027-01-01",
+      "valor_m": 6.51,
+      "data_leitura": "2027-01-02",
       "fonte": "DMH-PY (fallback BR)",
-      "variacao_24h": -0.1,
+      "variacao_24h": -0.12,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-26",
-          "valor_m": 7.2
-        },
         {
           "data": "2026-12-27",
           "valor_m": 7.14
@@ -229,21 +225,21 @@
         {
           "data": "2027-01-01",
           "valor_m": 6.63
+        },
+        {
+          "data": "2027-01-02",
+          "valor_m": 6.51
         }
       ]
     },
     {
       "nome": "Vallemi PY",
-      "valor_m": 6.85,
-      "data_leitura": "2027-01-01",
+      "valor_m": 6.72,
+      "data_leitura": "2027-01-02",
       "fonte": "DMH-PY",
-      "variacao_24h": -0.15,
+      "variacao_24h": -0.13,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-26",
-          "valor_m": 7.74
-        },
         {
           "data": "2026-12-27",
           "valor_m": 7.5
@@ -267,21 +263,21 @@
         {
           "data": "2027-01-01",
           "valor_m": 6.85
+        },
+        {
+          "data": "2027-01-02",
+          "valor_m": 6.72
         }
       ]
     },
     {
       "nome": "Concepción PY",
-      "valor_m": 9.02,
-      "data_leitura": "2027-01-01",
+      "valor_m": 8.87,
+      "data_leitura": "2027-01-02",
       "fonte": "DMH-PY",
-      "variacao_24h": -0.11,
+      "variacao_24h": -0.15,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-26",
-          "valor_m": 9.69
-        },
         {
           "data": "2026-12-27",
           "valor_m": 9.62
@@ -305,21 +301,21 @@
         {
           "data": "2027-01-01",
           "valor_m": 9.02
+        },
+        {
+          "data": "2027-01-02",
+          "valor_m": 8.87
         }
       ]
     },
     {
       "nome": "Assunção PY",
-      "valor_m": 9.41,
-      "data_leitura": "2027-01-01",
+      "valor_m": 9.44,
+      "data_leitura": "2027-01-02",
       "fonte": "DMH-PY",
-      "variacao_24h": 0.02,
+      "variacao_24h": 0.03,
       "atual": true,
       "serie": [
-        {
-          "data": "2026-12-26",
-          "valor_m": 9.09
-        },
         {
           "data": "2026-12-27",
           "valor_m": 9.17
@@ -343,6 +339,10 @@
         {
           "data": "2027-01-01",
           "valor_m": 9.41
+        },
+        {
+          "data": "2027-01-02",
+          "valor_m": 9.44
         }
       ]
     }
